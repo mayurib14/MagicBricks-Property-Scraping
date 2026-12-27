@@ -49,5 +49,4 @@ MagicBricks-Property-Scraping/
 The extracted property data is stored in:
 `data/MagicBricks_Properties.csv`
 
-`data/MagicBricks_Properties.csv`
 
