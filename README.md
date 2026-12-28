@@ -37,16 +37,41 @@ MagicBricks-Property-Scraping/
     └── MagicBricks_Properties.csv
 ```
 
+## Virtual Environment Setup
+
+Create a Python virtual environment using Python 3.11:
+
+```bash
+py -3.11 -m venv Scrapping_Data_env
+```
+
+Activate the virtual environment on Windows:
+
+```bash
+Scrapping_Data_env\Scripts\activate
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Execution
 
 1. Open the project in VS Code or Jupyter Notebook.
-2. Open `Scrap.ipynb`.
-3. Execute the notebook cells.
-4. The scraped property details are exported into CSV format.
+2. Activate the virtual environment.
+3. Open `Scrap.ipynb`.
+4. Select the virtual environment as the Jupyter kernel.
+5. Execute the notebook cells.
+6. The scraped property details are exported into CSV format.
 
 ## Output
 
 The extracted property data is stored in:
-`data/MagicBricks_Properties.csv`
+
+```text
+data/MagicBricks_Properties.csv
+```
 
 
